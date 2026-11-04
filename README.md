@@ -49,12 +49,8 @@ d)	Steps to Clean Up (Terminate the Instance)
 
 
 Snap Shots:
- 
-
-Snap Shot 1: Simple Storage Service (S3)
- 
-
-Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
+ <img width="1920" height="899" alt="Screenshot 2026-11-04 195931" src="https://github.com/user-attachments/assets/2a841a3b-918d-41bd-a69a-dcebde8208c9" />
+<img width="1920" height="912" alt="Screenshot 2026-11-04 200549" src="https://github.com/user-attachments/assets/cb1c7348-b4de-4c89-8755-6c945c3cfd43" />
 <img width="1917" height="910" alt="{06D82451-C45A-4594-BD98-D38EFAEF31F2}" src="https://github.com/user-attachments/assets/3b00bbae-1e20-4638-9428-095b732557ee" />
 
 
