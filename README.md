@@ -55,6 +55,8 @@ Snap Shot 1: Simple Storage Service (S3)
  
 
 Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
+<img width="1917" height="910" alt="{06D82451-C45A-4594-BD98-D38EFAEF31F2}" src="https://github.com/user-attachments/assets/3b00bbae-1e20-4638-9428-095b732557ee" />
+
 
 
 
